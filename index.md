@@ -975,12 +975,12 @@ home_layout: true
     <div class="timeline-feature is-publication" aria-live="polite">
       <div class="timeline-feature-label" data-timeline-label>Selected Publication</div>
       <div class="timeline-feature-media" data-timeline-media>
-        <img data-timeline-image src="/images/VINCIT.png" alt="VINCIT schematic for localized in vivo CAR T cell generation">
+        <img data-timeline-image src="/images/NanoSTAMP.png" alt="NanoSTAMP spatial profiling workflow for pooled barcoded mRNA lipid nanoparticles">
       </div>
       <div class="timeline-feature-copy">
         <span data-timeline-date>bioRxiv / 2026.11.18</span>
-        <h3><a data-timeline-link href="https://www.biorxiv.org/content/10.64898/2026.11.16.767176v1" target="_blank" rel="noopener">VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering</a></h3>
-        <p data-timeline-description>Co-first and corresponding author. VINCIT is an injectable nanofiber-hydrogel composite that retains viral vectors and recruits immune cells for localized CAR T cell generation in vivo, enabling CD19+ B cell depletion and sustained tumor control in a humanized mouse model of lymphoma.</p>
+        <h3><a data-timeline-link href="https://www.biorxiv.org/content/10.64898/2026.08.25.746710v1" target="_blank" rel="noopener">Spatial profiling of pooled mRNA-LNP delivery in vivo with NanoSTAMP</a></h3>
+        <p data-timeline-description>NanoSTAMP combines barcoded pooled LNP screening with spatial-omics readouts to connect formulation identity with cell-type-specific uptake, cargo expression, and neighboring multicellular tissue responses in vivo.</p>
       </div>
       <div class="timeline-feature-controls" aria-label="Timeline event navigation">
         <button type="button" data-timeline-prev aria-label="Previous timeline event">&#8249;</button>
@@ -1177,15 +1177,14 @@ home_layout: true
             <strong>Nature Biomedical Engineering (in press)</strong>
             <span>Age-adaptive mRNA vaccines</span>
           </a>
-          <a class="timeline-event publication" href="https://www.biorxiv.org/content/10.64898/2026.08.25.746710v1" target="_blank" rel="noopener" data-date="2026.10" data-title="Spatial profiling of pooled mRNA-LNP delivery in vivo with NanoSTAMP" data-image="/images/NanoSTAMP.png" data-description="NanoSTAMP combines barcoded pooled LNP screening with spatial-omics readouts to connect formulation identity with cell-type-specific uptake, cargo expression, and neighboring multicellular tissue responses in vivo." style="--x: 95.7%; --y: 250px; --w: 135px;">
-            <strong>bioRxiv</strong>
-            <span>NanoSTAMP spatial LNP screening</span>
-          </a>
-          </div>
-          <a class="timeline-event publication" href="https://www.biorxiv.org/content/10.64898/2026.11.16.767176v1" target="_blank" rel="noopener" data-date="2026.11.18" data-title="VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering" data-image="/images/VINCIT.png" data-description="Co-first and corresponding author. VINCIT is an injectable nanofiber-hydrogel composite that retains viral vectors and recruits immune cells for localized CAR T cell generation in vivo, enabling CD19+ B cell depletion and sustained tumor control in a humanized mouse model of lymphoma." style="--x: 3260px; --y: 250px; --w: 170px;">
+          <a class="timeline-event publication" href="https://www.biorxiv.org/content/10.64898/2026.11.16.767176v1" target="_blank" rel="noopener" data-date="2026.10" data-title="VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering" data-image="/images/VINCIT.png" data-description="Co-first and corresponding author. VINCIT is an injectable nanofiber-hydrogel composite that retains viral vectors and recruits immune cells for localized CAR T cell generation in vivo, enabling CD19+ B cell depletion and sustained tumor control in a humanized mouse model of lymphoma." style="--x: 95.7%; --y: 250px; --w: 135px;">
             <strong>bioRxiv</strong>
             <span>VINCIT in vivo CAR T engineering</span>
-            <em>Co-first &amp; corresponding</em>
+          </a>
+          </div>
+          <a class="timeline-event publication" href="https://www.biorxiv.org/content/10.64898/2026.08.25.746710v1" target="_blank" rel="noopener" data-date="2026.11.18" data-title="Spatial profiling of pooled mRNA-LNP delivery in vivo with NanoSTAMP" data-image="/images/NanoSTAMP.png" data-description="NanoSTAMP combines barcoded pooled LNP screening with spatial-omics readouts to connect formulation identity with cell-type-specific uptake, cargo expression, and neighboring multicellular tissue responses in vivo." style="--x: 3260px; --y: 250px; --w: 170px;">
+            <strong>bioRxiv</strong>
+            <span>NanoSTAMP spatial LNP screening</span>
           </a>
         </div>
       </div>
