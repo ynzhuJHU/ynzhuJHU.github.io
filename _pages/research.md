@@ -26,7 +26,7 @@ layout: single
 
 <div class="research-stats">
   <a class="research-stat" href="#lead-author-publications">
-    <strong class="count-up" data-count="14">14</strong>
+    <strong class="count-up" data-count="15">15</strong>
     <span>lead-author publications</span>
   </a>
   <a class="research-stat" href="#collaborative-publications">
@@ -104,11 +104,11 @@ layout: single
 <p class="research-author-key">Lead-author cards use * for equal contribution and # for corresponding author. Collaborative publications use † for equal contribution and * for corresponding author.</p>
 
 
-<nav class="research-library-nav" aria-label="Publication categories"><a href="#lead-author-publications">Lead-author <span>14</span></a><a href="#collaborative-publications">Collaborative <span>25</span></a><a href="#review-articles">Reviews <span>3</span></a></nav>
+<nav class="research-library-nav" aria-label="Publication categories"><a href="#lead-author-publications">Lead-author <span>15</span></a><a href="#collaborative-publications">Collaborative <span>25</span></a><a href="#review-articles">Reviews <span>3</span></a></nav>
 <div class="about-experience research-lead-publications">
 <section data-card-rail aria-labelledby="lead-author-publications">
 <div class="about-publication-toolbar">
-  <h3 id="lead-author-publications" class="research-group-title">Lead-author publications <span>14</span></h3>
+  <h3 id="lead-author-publications" class="research-group-title">Lead-author publications <span>15</span></h3>
   <div class="about-rail-controls"><button type="button" data-rail-prev aria-controls="lead-publication-rail" aria-label="Previous publications"><span aria-hidden="true">&#8592;</span></button><button type="button" data-rail-next aria-controls="lead-publication-rail" aria-label="Next publications"><span aria-hidden="true">&#8594;</span></button></div>
 </div>
 <div class="about-publication-rail" id="lead-publication-rail" tabindex="0" role="region" aria-label="Lead-author publications, scroll horizontally">

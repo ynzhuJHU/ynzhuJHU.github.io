@@ -568,10 +568,16 @@ home_layout: true
 
 .timeline-board {
   position: relative;
-  width: 3250px;
+  width: 3450px;
   height: 422px;
-  min-width: 3250px;
+  min-width: 3450px;
   --axis-y: 382px;
+}
+
+.timeline-history {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3250px;
 }
 
 .timeline-lane {
@@ -850,7 +856,7 @@ home_layout: true
 
     <nav class="home-research-stats" aria-label="Research publication and patent totals">
       <a class="home-research-stat" href="/research/#lead-author-publications" data-page-preview="Lead-author publications">
-        <strong class="home-count-up" data-count="14">0</strong>
+        <strong class="home-count-up" data-count="15">0</strong>
         <span>lead-author publications</span>
       </a>
       <a class="home-research-stat" href="/research/#collaborative-publications" data-page-preview="Collaborative publications">
@@ -966,15 +972,15 @@ home_layout: true
       </div>
     </div>
 
-    <div class="timeline-feature" aria-live="polite">
-      <div class="timeline-feature-label" data-timeline-label>Career Timeline Highlight</div>
+    <div class="timeline-feature is-publication" aria-live="polite">
+      <div class="timeline-feature-label" data-timeline-label>Selected Publication</div>
       <div class="timeline-feature-media" data-timeline-media>
-        <img data-timeline-image src="/images/2026%20ASGCT.jpg" alt="ASGCT Annual Meeting">
+        <img data-timeline-image src="/images/VINCIT.png" alt="VINCIT schematic for localized in vivo CAR T cell generation">
       </div>
       <div class="timeline-feature-copy">
-        <span data-timeline-date>2026.05</span>
-        <h3><a data-timeline-link href="#" target="_blank" rel="noopener">ASGCT Annual Meeting</a></h3>
-        <p data-timeline-description>Oral presentation at ASGCT on age-related heterogeneity of systemic gene expression in mRNA lipid nanoparticle cancer vaccines.</p>
+        <span data-timeline-date>bioRxiv / 2026.11.18</span>
+        <h3><a data-timeline-link href="https://www.biorxiv.org/content/10.64898/2026.11.16.767176v1" target="_blank" rel="noopener">VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering</a></h3>
+        <p data-timeline-description>Co-first and corresponding author. VINCIT is an injectable nanofiber-hydrogel composite that retains viral vectors and recruits immune cells for localized CAR T cell generation in vivo, enabling CD19+ B cell depletion and sustained tumor control in a humanized mouse model of lymphoma.</p>
       </div>
       <div class="timeline-feature-controls" aria-label="Timeline event navigation">
         <button type="button" data-timeline-prev aria-label="Previous timeline event">&#8249;</button>
@@ -998,6 +1004,8 @@ home_layout: true
           <div class="timeline-lane talks"><div class="timeline-lane-label">Talks</div></div>
           <div class="timeline-lane publications"><div class="timeline-lane-label">Selected Publications</div></div>
 
+          <div class="timeline-axis"></div>
+          <div class="timeline-history">
           <div class="timeline-gridline" style="--x: 7%;"></div>
           <div class="timeline-gridline" style="--x: 15%;"></div>
           <div class="timeline-gridline" style="--x: 24%;"></div>
@@ -1008,7 +1016,6 @@ home_layout: true
           <div class="timeline-gridline" style="--x: 86%;"></div>
           <div class="timeline-gridline" style="--x: 94.5%;"></div>
 
-          <div class="timeline-axis"></div>
           <span class="timeline-year" style="--x: 7%;">2019</span>
           <span class="timeline-year" style="--x: 15%;">2020</span>
           <span class="timeline-year" style="--x: 24%;">2021</span>
@@ -1173,6 +1180,12 @@ home_layout: true
           <a class="timeline-event publication" href="https://www.biorxiv.org/content/10.64898/2026.08.25.746710v1" target="_blank" rel="noopener" data-date="2026.10" data-title="Spatial profiling of pooled mRNA-LNP delivery in vivo with NanoSTAMP" data-image="/images/NanoSTAMP.png" data-description="NanoSTAMP combines barcoded pooled LNP screening with spatial-omics readouts to connect formulation identity with cell-type-specific uptake, cargo expression, and neighboring multicellular tissue responses in vivo." style="--x: 95.7%; --y: 250px; --w: 135px;">
             <strong>bioRxiv</strong>
             <span>NanoSTAMP spatial LNP screening</span>
+          </a>
+          </div>
+          <a class="timeline-event publication" href="https://www.biorxiv.org/content/10.64898/2026.11.16.767176v1" target="_blank" rel="noopener" data-date="2026.11.18" data-title="VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering" data-image="/images/VINCIT.png" data-description="Co-first and corresponding author. VINCIT is an injectable nanofiber-hydrogel composite that retains viral vectors and recruits immune cells for localized CAR T cell generation in vivo, enabling CD19+ B cell depletion and sustained tumor control in a humanized mouse model of lymphoma." style="--x: 3260px; --y: 250px; --w: 170px;">
+            <strong>bioRxiv</strong>
+            <span>VINCIT in vivo CAR T engineering</span>
+            <em>Co-first &amp; corresponding</em>
           </a>
         </div>
       </div>
