@@ -1,9 +1,19 @@
 {
   "scholar_id": "rp1pkakAAAAJ",
   "source": "google_scholar",
-  "last_updated": "2026-12-15T05:18:37+00:00",
-  "total_citations": 2034,
+  "last_updated": "2026-12-16T03:47:03+00:00",
+  "total_citations": 1606,
   "publications": [
+    {
+      "id": "vincit",
+      "title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
+      "citations": 0,
+      "citation_label": "citations",
+      "status": "matched",
+      "matched_title": "VINCIT: A virus-incorporated biomaterial niche enables spatially controlled in vivo CAR T cell engineering",
+      "matched_year": "2026",
+      "match_score": 1.0
+    },
     {
       "id": "nanostamp",
       "title": "Spatial profiling of pooled mRNA-LNP delivery in vivo with NanoSTAMP",
