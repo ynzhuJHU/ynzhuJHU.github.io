@@ -1,8 +1,8 @@
 {
   "scholar_id": "rp1pkakAAAAJ",
   "source": "google_scholar",
-  "last_updated": "2026-12-20T14:39:13+00:00",
-  "total_citations": 2042,
+  "last_updated": "2026-12-21T17:58:31+00:00",
+  "total_citations": 2048,
   "publications": [
     {
       "id": "vincit",
@@ -37,7 +37,7 @@
     {
       "id": "beta-cell-directed-rna-delivery",
       "title": "Engineering Lipid Nanoparticles through Integrated Compositional and Ligand Targeting Enhances β Cell-Directed RNA Delivery",
-      "citations": 2,
+      "citations": 3,
       "citation_label": "citations",
       "status": "matched",
       "matched_title": "Engineering Lipid Nanoparticles through Integrated Compositional and Ligand Targeting Enhances β Cell-Directed RNA Delivery",
@@ -77,7 +77,7 @@
     {
       "id": "lnp-nanofiber-hydrogel",
       "title": "An mRNA lipid nanoparticle-incorporated nanofiber-hydrogel composite for cancer immunotherapy",
-      "citations": 51,
+      "citations": 52,
       "citation_label": "citations",
       "status": "matched",
       "matched_title": "An mRNA lipid nanoparticle-incorporated nanofiber-hydrogel composite for cancer immunotherapy",
@@ -117,7 +117,7 @@
     {
       "id": "intraduodenal-liver-editing",
       "title": "Optimization of lipid nanoparticles for gene editing of the liver via intraduodenal delivery",
-      "citations": 31,
+      "citations": 32,
       "citation_label": "citations",
       "status": "matched",
       "matched_title": "Optimization of lipid nanoparticles for gene editing of the liver via intraduodenal delivery",
